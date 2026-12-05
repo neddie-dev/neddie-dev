@@ -58,8 +58,6 @@
 
 ---
 
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -84,7 +82,7 @@
   </a>
 </p>
 
-**Discord:** `neddie-dev`
+**Discord:** `n3ddo`
 
 ---
 
