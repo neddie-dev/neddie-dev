@@ -61,11 +61,6 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=neddie-dev&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neddie-dev&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages"/>
-</p>
-
-<p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=neddie-dev&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 </p>
 
