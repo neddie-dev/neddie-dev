@@ -58,20 +58,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-### 🚗 Trieton Rentals
-A full-stack vehicle rental and booking platform featuring vehicle management, booking requests, customer profiles and an administrative dashboard.
-
-**Tech Stack:** React, TypeScript, Tailwind CSS, Cloudflare Workers, D1, R2, Firebase
-
-[Visit Website](https://trietonrentals.com)
-
-### 🌿 Plantz Aura
-A full-stack e-commerce platform for plants and gardening products, featuring product management, shopping cart, checkout, order history and an admin panel.
-
-**Tech Stack:** React, TypeScript, Tailwind CSS, Firebase, Cloudflare Workers
-
 ---
 
 ## 📊 GitHub Statistics
